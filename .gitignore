@@ -1,0 +1,66 @@
+# =====================================================================
+#  .gitignore — сайт International Energy Consulting (статичний HTML)
+# =====================================================================
+
+# --- Робочі матеріали проєкту (не для публікації) ---------------------
+# Вихідні файли від замовника: ТЗ, логотип, тимчасові превʼю
+tmp/
+# Готові zip-архіви для передачі замовнику
+dist/
+*.zip
+# Резервна копія сторінки з попередньою редакцією текстів
+index-edited.html
+
+# --- Редактори та IDE -----------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+# JetBrains (WebStorm, PhpStorm, IntelliJ IDEA…)
+.idea/
+*.iml
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# --- Службові файли ОС ------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# Linux
+.directory
+.Trash-*
+
+# --- Інструменти та локальні налаштування ----------------------------
+# Налаштування Claude Code та інших AI-асистентів
+.claude/
+# Node.js (на випадок, якщо колись зʼявляться інструменти збірки)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
+# Секрети та змінні середовища
+.env
+.env.*
+!.env.example
+
+# --- Логи, кеші, тимчасові файли ------------------------------------
+*.log
+*.tmp
+*.bak
+.cache/

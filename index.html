@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.className += ' js';</script>
+
+  <!-- =================================================================
+       SEO: назва сторінки та опис для Google (видно у результатах пошуку)
+       ================================================================= -->
+  <!-- ЧЕРНЕТКА: сторінку закрито від пошукових систем.
+       Перед справжнім запуском сайту видаліть цей рядок. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>International Energy Consulting — енергетичні рішення, що спираються на досвід</title>
+  <meta name="description" content="Українська енергетична компанія, що поєднує консалтинг, інженерну експертизу, практичний досвід ведення бізнесу та міжнародне партнерство.">
+  <!-- TODO: коли буде домен — замінити ДОМЕН на адресу сайту і розкоментувати:
+  <link rel="canonical" href="https://ДОМЕН/">
+  <link rel="alternate" hreflang="uk" href="https://ДОМЕН/">
+  <link rel="alternate" hreflang="en" href="https://ДОМЕН/en/">
+  <link rel="alternate" hreflang="x-default" href="https://ДОМЕН/">
+  -->
+
+  <!-- Як виглядатиме посилання в соцмережах і месенджерах -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="International Energy Consulting">
+  <meta property="og:title" content="International Energy Consulting">
+  <meta property="og:description" content="Українська енергетична компанія, що поєднує консалтинг, інженерну експертизу, практичний досвід ведення бізнесу та міжнародне партнерство.">
+  <!-- Адреса картинки має бути повною, інакше месенджери її не покажуть. Змінити, коли буде домен -->
+  <meta property="og:image" content="https://meropush.github.io/iec/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13213f">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Шрифт і стилі -->
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Дані про компанію для Google (не видно на сторінці). ЗАГЛУШКИ: адреса, пошта, соцмережі -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "International Energy Consulting",
+    "alternateName": "IEC",
+    "description": "Українська багатопрофільна енергетична компанія, що працює на перетині бізнесу, науки та інженерії.",
+    "logo": "assets/img/logo-dark.svg",
+    "email": "office@iec.com.ua",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "просп. Дмитра Яворницького, 1",
+      "addressLocality": "Дніпро",
+      "addressCountry": "UA"
+    },
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+
+  <!-- =================================================================
+       ШАПКА
+       Пункти меню ведуть до блоків сторінки (href="#id-блоку").
+       ================================================================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <a class="header__logo" href="#top" aria-label="International Energy Consulting — на початок сторінки">
+        <img class="logo-white" src="assets/img/logo-white.svg" alt="International Energy Consulting" width="246" height="63">
+        <img class="logo-dark" src="assets/img/logo-dark.svg" alt="International Energy Consulting" width="246" height="63">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">Про компанію</a></li>
+          <li><a class="nav__link" href="#services">Напрями</a></li>
+          <li><a class="nav__link" href="#experience">Досвід</a></li>
+          <li><a class="nav__link" href="#expertise">Експертиза</a></li>
+          <li><a class="nav__link" href="#cooperation">Співпраця</a></li>
+          <li><a class="nav__link" href="#contacts">Контакти</a></li>
+        </ul>
+
+        <!-- Видно лише в мобільному меню -->
+        <div class="nav__footer">
+          <!-- ЗАГЛУШКА: пошта -->
+          <a href="mailto:office@iec.com.ua">office@iec.com.ua</a>
+          <a class="btn btn--light" href="#contacts">Зв’язатися з нами</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Перемикач мови. Англійська версія лежатиме у папці en/ -->
+        <div class="lang" aria-label="Мова сайту">
+          <a href="./" hreflang="uk" lang="uk" aria-current="true">UA</a>
+          <span aria-hidden="true">/</span>
+          <a href="en/" hreflang="en" lang="en">EN</a>
+        </div>
+
+        <a class="btn btn--sm btn--header" href="#contacts">Зв’язатися</a>
+
+        <button class="burger" id="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Відкрити меню">
+          <span class="burger__lines"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main id="main">
+
+    <!-- ===============================================================
+         БЛОК 1. ПЕРШИЙ ЕКРАН
+         =============================================================== -->
+    <section class="hero" id="top">
+
+      <!-- Фонове фото. Щоб замінити: покладіть нові файли в assets/img
+           з тими самими назвами (hero-960 / hero-1600 / hero-2400.webp) -->
+      <picture class="hero__media">
+        <img
+          src="assets/img/hero-1600.webp"
+          srcset="assets/img/hero-960.webp 960w, assets/img/hero-1600.webp 1600w, assets/img/hero-2400.webp 2400w"
+          sizes="100vw"
+          width="2400" height="1600"
+          alt="Високовольтні лінії електропередачі на заході сонця"
+          fetchpriority="high">
+      </picture>
+
+      <div class="container hero__content">
+        <p class="eyebrow">International Energy Consulting</p>
+
+        <h1 class="hero__title">
+          <strong>Енергетичні рішення,</strong>
+          що спираються на досвід
+        </h1>
+
+        <p class="hero__text">
+          Українська енергетична компанія, що поєднує консалтинг, інженерну
+          експертизу, практичний досвід ведення бізнесу та міжнародне партнерство.
+        </p>
+
+        <div class="hero__buttons">
+          <a class="btn btn--light" href="#contacts">
+            Зв’язатися з нами
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#about">Про компанію</a>
+        </div>
+      </div>
+
+      <!-- Ключові факти (з блоку «Досвід та потенціал у цифрах» ТЗ).
+           Щоб змінити — правте текст у fact__value та fact__label -->
+      <div class="container">
+        <ul class="hero__facts">
+          <li class="fact">
+            <span class="fact__value"><small>з</small> 2006 <small>року</small></span>
+            <span class="fact__label">досвід промислового виробництва</span>
+          </li>
+          <li class="fact">
+            <span class="fact__value"><small>з</small> 2015 <small>року</small></span>
+            <span class="fact__label">досвід експлуатації сонячної електростанції</span>
+          </li>
+          <li class="fact">
+            <span class="fact__value">200+</span>
+            <span class="fact__label">фахівців на виробництві засновників</span>
+          </li>
+          <li class="fact">
+            <span class="fact__value">50 <small>га</small></span>
+            <span class="fact__label">земельний ресурс для розвитку енергетичних проєктів</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 2. ПРО КОМПАНІЮ
+         =============================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="split">
+          <div class="split__head reveal">
+            <p class="eyebrow">Про компанію</p>
+            <h2 class="title">
+              <strong>International</strong> Energy Consulting
+            </h2>
+          </div>
+
+          <div class="split__body reveal">
+            <p class="lead">
+              International Energy Consulting — українська багатопрофільна
+              енергетична компанія, що працює на перетині бізнесу, науки та інженерії.
+            </p>
+            <p>
+              Основними напрямами діяльності є енергетичний консалтинг, системи
+              накопичення енергії, розвиток діяльності на ринку електроенергії
+              та супровід енергетичних проєктів.
+            </p>
+            <p>
+              В основі нашого підходу — багаторічний підприємницький досвід
+              засновників, розуміння потреб промисловості та практичні
+              компетенції у сфері енергетики.
+            </p>
+            <p>
+              Ми допомагаємо бізнесу орієнтуватися в енергетичному секторі,
+              знаходити технологічні та комерційні рішення, налагоджувати
+              співпрацю з виробниками обладнання й реалізовувати спільні ініціативи.
+            </p>
+          </div>
+        </div>
+
+        <!-- Стратегічна мета компанії -->
+        <blockquote class="mission reveal">
+          <svg class="mission__wave" viewBox="140 10 210 140" aria-hidden="true"><defs><linearGradient id="wave" x1="198.05" y1="143.57" x2="337.61" y2="4.01" gradientUnits="userSpaceOnUse"><stop offset=".2" stop-color="#9cbe00"/><stop offset=".6" stop-color="#65ac35"/></linearGradient></defs><path fill="url(#wave)" d="M332.87,17.17c-3.69-.52-7.39-.78-11.08-.78-18.86,0-37.36,6.74-51.09,19.96-10.58,8.89-23.35,30.89-31.22,42.34-19.25,28.02-36.96,36.13-51.09,36.13-13.07,0-23.05-6.93-28.34-11.45,7.07,12.3,19.93,20.99,35.91,23.87,21.59,3.87,43.61-3.87,58.59-20.31.28-.31.56-.64.84-.96.62-.7,1.23-1.42,1.82-2.15,13.1-16.03,22.2-36.28,38.8-48.93,7.3-5.35,15.92-8.25,24.42-8.25s16.45,2.75,23.17,8.69c3.04,2.67,6.66,3.96,10.29,3.96,4.47,0,8.93-1.95,12.27-5.66C381.81,32.6,349.38,19.63,332.87,17.17Z"/></svg>
+          <p>
+            Наша стратегічна мета — <strong>розвиток енергетичного бізнесу в Україні</strong>,
+            впровадження сучасних технологій та інтеграція в міжнародний
+            енергетичний ринок.
+          </p>
+        </blockquote>
+
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 3. НАПРЯМИ ДІЯЛЬНОСТІ (слайдер)
+         Кожен напрям — окремий слайд (article class="slide").
+         Слайди гортаються стрілками, кнопками-назвами або свайпом.
+         Щоб змінити текст — правте потрібний слайд.
+         =============================================================== -->
+    <section class="section section--soft" id="services">
+      <div class="container">
+
+        <div class="slider-head reveal">
+          <div class="section-head">
+            <h2 class="title"><strong>Напрями</strong> діяльності</h2>
+          </div>
+          <div class="slider__arrows">
+            <button class="slider__arrow slider__arrow--prev" type="button" data-slide-prev aria-label="Попередній напрям"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="slider__arrow" type="button" data-slide-next aria-label="Наступний напрям"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+
+        <div class="slider reveal" data-slider aria-roledescription="карусель" aria-label="Напрями діяльності">
+          <ul class="slider__nav">
+            <li><button class="slider__nav-btn is-active" type="button" data-slide-to="0" aria-controls="service-consulting" aria-current="true">
+              <span class="slider__nav-num">01</span>Енергетичний консалтинг
+            </button></li>
+            <li><button class="slider__nav-btn" type="button" data-slide-to="1" aria-controls="service-bess">
+              <span class="slider__nav-num">02</span>Системи накопичення енергії
+            </button></li>
+            <li><button class="slider__nav-btn" type="button" data-slide-to="2" aria-controls="service-trading">
+              <span class="slider__nav-num">03</span>Торгівля електроенергією
+            </button></li>
+            <li><button class="slider__nav-btn" type="button" data-slide-to="3" aria-controls="service-infrastructure">
+              <span class="slider__nav-num">04</span>Енергетична інфраструктура
+            </button></li>
+            <li><button class="slider__nav-btn" type="button" data-slide-to="4" aria-controls="service-engineering">
+              <span class="slider__nav-num">05</span>Інжиніринг та інновації
+            </button></li>
+            <li><button class="slider__nav-btn" type="button" data-slide-to="5" aria-controls="service-international">
+              <span class="slider__nav-num">06</span>Міжнародне співробітництво
+            </button></li>
+          </ul>
+
+          <div class="slider__track" tabindex="0">
+          <!-- 01. Енергетичний консалтинг -->
+          <article class="slide" id="service-consulting" aria-roledescription="слайд" aria-label="1 з 6: Енергетичний консалтинг">
+            <img class="slide__img" src="assets/img/consulting-800.webp"
+                 srcset="assets/img/consulting-800.webp 800w, assets/img/consulting-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Робоча нарада в сучасному офісі">
+            <div class="slide__body">
+              <span class="slide__num">01 <span>/ 06</span></span>
+              <h3 class="slide__title">Енергетичний консалтинг</h3>
+              <p>Консультаційний та експертний супровід бізнесу у сфері енергетики. Аналіз ринкових можливостей, пошук технологічних і комерційних рішень, підтримка у плануванні енергетичних проєктів та формуванні партнерств.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          <!-- 02. Системи накопичення енергії -->
+          <article class="slide" id="service-bess" aria-roledescription="слайд" aria-label="2 з 6: Системи накопичення енергії">
+            <img class="slide__img" src="assets/img/bess-800.webp"
+                 srcset="assets/img/bess-800.webp 800w, assets/img/bess-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Контейнерні системи накопичення енергії біля сонячної електростанції">
+            <div class="slide__body">
+              <span class="slide__num">02 <span>/ 06</span></span>
+              <h3 class="slide__title">Системи накопичення енергії</h3>
+              <p>Співпраця з виробниками енергетичного обладнання, постачання систем накопичення енергії (BESS), консультаційний супровід їх підбору та впровадження для промислових, комерційних і побутових споживачів.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          <!-- 03. Торгівля електроенергією -->
+          <article class="slide" id="service-trading" aria-roledescription="слайд" aria-label="3 з 6: Торгівля електроенергією">
+            <img class="slide__img" src="assets/img/trading-800.webp"
+                 srcset="assets/img/trading-800.webp 800w, assets/img/trading-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Лінія електропередачі серед квітучого поля під блакитним небом">
+            <div class="slide__body">
+              <span class="slide__num">03 <span>/ 06</span></span>
+              <h3 class="slide__title">Торгівля електроенергією</h3>
+              <p>Розвиток діяльності у сфері купівлі та продажу електроенергії на українському та міжнародному ринках, зокрема транскордонної торгівлі, імпорту та експорту електроенергії.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          <!-- 04. Енергетична інфраструктура -->
+          <article class="slide" id="service-infrastructure" aria-roledescription="слайд" aria-label="4 з 6: Енергетична інфраструктура">
+            <img class="slide__img" src="assets/img/infrastructure-800.webp"
+                 srcset="assets/img/infrastructure-800.webp 800w, assets/img/infrastructure-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Електрична підстанція">
+            <div class="slide__body">
+              <span class="slide__num">04 <span>/ 06</span></span>
+              <h3 class="slide__title">Енергетична інфраструктура</h3>
+              <p>Консультаційний та інженерний супровід проєктів у сфері генерації, накопичення енергії, електропостачання та модернізації енергетичної інфраструктури.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          <!-- 05. Інжиніринг та інновації -->
+          <article class="slide" id="service-engineering" aria-roledescription="слайд" aria-label="5 з 6: Інжиніринг та інновації">
+            <img class="slide__img" src="assets/img/engineering-800.webp"
+                 srcset="assets/img/engineering-800.webp 800w, assets/img/engineering-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Сучасний верстат з ЧПК під час обробки металу">
+            <div class="slide__body">
+              <span class="slide__num">05 <span>/ 06</span></span>
+              <h3 class="slide__title">Інжиніринг та інновації</h3>
+              <p>Інженерний і науково-технічний консалтинг, оцінювання технологічних рішень, сприяння впровадженню інновацій та практичному застосуванню наукових розробок в енергетиці.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          <!-- 06. Міжнародне співробітництво -->
+          <article class="slide" id="service-international" aria-roledescription="слайд" aria-label="6 з 6: Міжнародне співробітництво">
+            <img class="slide__img" src="assets/img/international-800.webp"
+                 srcset="assets/img/international-800.webp 800w, assets/img/international-1400.webp 1400w"
+                 sizes="(max-width: 900px) 90vw, 680px" width="1400" height="933" loading="lazy"
+                 alt="Будівля з прапорами Європейського Союзу">
+            <div class="slide__body">
+              <span class="slide__num">06 <span>/ 06</span></span>
+              <h3 class="slide__title">Міжнародне співробітництво</h3>
+              <p>Розвиток ділових відносин з енергетичними компаніями, виробниками обладнання та технологічними партнерами. Супровід виходу міжнародних компаній на український ринок і формування спільних бізнес-проєктів.</p>
+              <a class="btn btn--primary" href="#contacts">Зв’язатися з нами</a>
+            </div>
+          </article>
+
+          </div>
+
+          <div class="slider__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 4. ДОСВІД ТА МОЖЛИВОСТІ (темний)
+         =============================================================== -->
+    <section class="section section--dark" id="experience">
+      <div class="container">
+
+        <div class="split">
+          <div class="split__head reveal">
+            <p class="eyebrow">Досвід та можливості</p>
+            <h2 class="title"><strong>Практичний досвід.</strong> Реальні можливості.</h2>
+          </div>
+          <div class="split__body reveal">
+            <p class="lead">
+              Підприємницький досвід засновників International Energy Consulting
+              охоплює енергетику, промислове виробництво, управління комерційною
+              нерухомістю та розвиток інфраструктурних проєктів.
+            </p>
+            <p>
+              Це дозволяє розглядати енергетичні рішення не лише з теоретичної,
+              а й із практичної точки зору, враховуючи реальні потреби бізнесу,
+              особливості експлуатації обладнання та перспективи розвитку підприємств.
+            </p>
+          </div>
+        </div>
+
+        <!-- Три опори. Фото — узагальнені тематичні -->
+        <div class="assets">
+          <article class="asset reveal">
+            <img src="assets/img/solar-800.webp" srcset="assets/img/solar-800.webp 800w, assets/img/solar-1400.webp 1400w"
+                 sizes="(max-width: 900px) 100vw, 400px" width="1400" height="1049" loading="lazy"
+                 alt="Сонячна електростанція з висоти">
+            <div class="asset__body">
+              <h3 class="asset__title">Енергетичні ресурси</h3>
+              <p>Багаторічний досвід сонячної генерації, експлуатації систем накопичення енергії та зарядної інфраструктури. Наявні земельні ресурси — для нових енергетичних проєктів.</p>
+            </div>
+          </article>
+          <article class="asset reveal">
+            <img src="assets/img/factory-800.webp" srcset="assets/img/factory-800.webp 800w, assets/img/factory-1400.webp 1400w"
+                 sizes="(max-width: 900px) 100vw, 400px" width="1400" height="788" loading="lazy"
+                 alt="Металообробне виробництво">
+            <div class="asset__body">
+              <h3 class="asset__title">Промисловий потенціал</h3>
+              <p>Досвід управління машинобудівним виробництвом: сучасна сертифікована виробнича база та впровадження енергетичних технологій на діючих підприємствах.</p>
+            </div>
+          </article>
+          <article class="asset reveal">
+            <img src="assets/img/office-800.webp" srcset="assets/img/office-800.webp 800w, assets/img/office-1400.webp 1400w"
+                 sizes="(max-width: 900px) 100vw, 400px" width="1400" height="933" loading="lazy"
+                 alt="Сучасна офісна будівля">
+            <div class="asset__body">
+              <h3 class="asset__title">Комерційна інфраструктура</h3>
+              <p>Об’єкти комерційної нерухомості у сфері бізнес-інтересів засновників — майданчики для систем накопичення, розподіленої генерації та енергоефективних технологій.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Цифри. data-count — число, до якого «відлічує» анімація -->
+        <h3 class="stats__title reveal">Досвід та потенціал у цифрах</h3>
+        <ul class="stats reveal">
+          <li class="stat">
+            <span class="stat__value"><small>з</small> 2006 <small>року</small></span>
+            <span class="stat__label">досвід промислового виробництва</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><small>з</small> 2015 <small>року</small></span>
+            <span class="stat__label">досвід експлуатації сонячної електростанції</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span data-count="200">200</span>+</span>
+            <span class="stat__label">фахівців на виробництві засновників</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span data-count="50">50</span> <small>га</small></span>
+            <span class="stat__label">земельний ресурс для розвитку енергетичних проєктів</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><small>понад</small> <span data-count="10">10</span> <small>років</small></span>
+            <span class="stat__label">наукового та інженерного досвіду в енергетичній галузі</span>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 5. НАУКОВА ТА ГАЛУЗЕВА ЕКСПЕРТИЗА
+         =============================================================== -->
+    <section class="section" id="expertise">
+      <div class="container">
+
+        <div class="expertise">
+          <div class="expertise__text reveal">
+            <p class="eyebrow">Наукова та галузева експертиза</p>
+            <h2 class="title"><strong>Наукова експертиза.</strong> Інженерний досвід.</h2>
+            <p class="lead">
+              Важлива складова International Energy Consulting — багаторічний
+              досвід засновників у науковій, інженерній та експертній
+              діяльності в енергетиці.
+            </p>
+            <p>
+              Компетенції охоплюють роботу з об’єктами атомної та теплової
+              енергетики, інженерні дослідження, оцінювання технічного стану,
+              надійності та безпеки енергетичних об’єктів.
+            </p>
+            <p>
+              Поєднання наукового підходу з досвідом ведення бізнесу дозволяє
+              комплексно оцінювати технічні, технологічні та комерційні аспекти
+              проєктів. Засновники беруть участь у галузевих ініціативах,
+              наукових дослідженнях та експертному обговоренні стратегії
+              розвитку енергетики України.
+            </p>
+          </div>
+
+          <!-- Фото з конференцій. ЗАГЛУШКИ: замінити на реальні фото -->
+          <div class="collage reveal">
+            <img class="collage__main" src="assets/img/conf-1-800.webp" srcset="assets/img/conf-1-800.webp 800w, assets/img/conf-1-1400.webp 1400w"
+                 sizes="(max-width: 900px) 100vw, 600px" width="1400" height="933" loading="lazy"
+                 alt="Панельна дискусія на галузевій конференції">
+            <img src="assets/img/conf-2-800.webp" width="800" height="400" loading="lazy"
+                 alt="Учасники круглого столу">
+            <img src="assets/img/conf-3-800.webp" width="800" height="533" loading="lazy"
+                 alt="Виступ на науковій конференції">
+          </div>
+        </div>
+
+        <!-- Організації, у яких працюють засновники.
+             Логотипи — з офіційних сайтів організацій (використання погодити).
+             Де логотипу немає — показуємо назву текстом. -->
+        <div class="orgs reveal">
+          <p class="orgs__title">Професійна та галузева діяльність засновників</p>
+          <ul class="orgs__list">
+            <li class="org">
+              <img src="assets/img/orgs/ukrns.webp" width="480" height="169" loading="lazy" alt="Українське ядерне товариство">
+            </li>
+            <!-- НДІ «Інноваційна енергетика» входить до складу УДУНТ:
+                 логотип університету + назва інституту поруч -->
+            <li class="org org--pair">
+              <img src="assets/img/orgs/udunt.webp" width="279" height="123" loading="lazy" alt="Український державний університет науки і технологій">
+              <span class="org__sub">Науково-дослідний<br> інститут<br> «Інноваційна<br> енергетика»</span>
+            </li>
+            <!-- Ініціативна платформа РЕДО (Робоча група з розвитку енергетики Дніпропетровської області).
+                 Логотип вирізано зі скриншота; бажано замінити на оригінальний файл -->
+            <li class="org">
+              <img src="assets/img/orgs/redo.webp" width="646" height="120" loading="lazy" alt="РЕДО — Робоча група з розвитку енергетики Дніпропетровської області">
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 6. МІЖНАРОДНЕ СПІВРОБІТНИЦТВО + ПАРТНЕРИ
+         =============================================================== -->
+    <section class="section section--soft" id="cooperation">
+      <div class="container">
+
+        <div class="split">
+          <div class="split__head reveal">
+            <h2 class="title"><strong>Міжнародне</strong> співробітництво</h2>
+          </div>
+          <div class="split__body reveal">
+            <p class="lead">
+              International Energy Consulting розвиває ділові відносини
+              з міжнародними енергетичними компаніями, виробниками обладнання,
+              інжиніринговими та технологічними організаціями.
+            </p>
+            <p>
+              Ми зацікавлені у довгострокових партнерствах, обміні професійним
+              досвідом, впровадженні сучасних технологій та розвитку спільного
+              енергетичного бізнесу в Україні й за її межами.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="directions__title reveal">Основні напрями співробітництва</h3>
+        <ol class="directions">
+          <li class="direction reveal"><span class="direction__num">01</span>Енергетичний консалтинг</li>
+          <li class="direction reveal"><span class="direction__num">02</span>Міжнародна торгівля електроенергією</li>
+          <li class="direction reveal"><span class="direction__num">03</span>Постачання та дистрибуція енергетичного обладнання</li>
+          <li class="direction reveal"><span class="direction__num">04</span>Впровадження енергетичних технологій</li>
+          <li class="direction reveal"><span class="direction__num">05</span>Реалізація спільних бізнес-ініціатив</li>
+        </ol>
+
+        <!-- Партнери: блоки з логотипами (чорно-білі, кольорові при наведенні).
+             Щоб додати партнера — скопіюйте один <li class="partner">
+             і замініть логотип (assets/img/partners) та alt. -->
+        <div class="partners reveal">
+          <h3 class="partners__title">Наші партнери</h3>
+          <ul class="partners__list">
+            <li class="partner"><img src="assets/img/partners/wgkd.svg" width="300" height="66" loading="lazy" alt="WGKD"></li>
+            <li class="partner"><img src="assets/img/partners/diakonie.webp" width="238" height="78" loading="lazy" alt="Diakonie Deutschland"></li>
+            <li class="partner partner--tall"><img src="assets/img/partners/caritas.webp" width="84" height="112" loading="lazy" alt="Caritas"></li>
+            <li class="partner"><img src="assets/img/partners/ekd.webp" width="316" height="112" loading="lazy" alt="EKD"></li>
+            <li class="partner partner--tall"><img src="assets/img/partners/vdd.webp" width="81" height="81" loading="lazy" alt="VDD"></li>
+            <li class="partner"><img src="assets/img/partners/dok.webp" width="148" height="77" loading="lazy" alt="dok"></li>
+            <li class="partner"><img src="assets/img/partners/bonanova.webp" width="370" height="112" loading="lazy" alt="Bonanova"></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===============================================================
+         БЛОК 7. КОНТАКТИ + КАРТА
+         ЗАГЛУШКИ: адреса, пошта.
+         Карта: Google Maps завантажується лише після натискання кнопки
+         (до того Google не отримує жодних даних, cookie не ставляться).
+         Щоб змінити місце на карті — змініть адресу після q= у data-map-src.
+         =============================================================== -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+
+        <div class="contacts__info reveal">
+          <h2 class="title"><strong>Контакти</strong></h2>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              </span>
+              <span class="contact-item__label">Місцезнаходження</span>
+              <address class="contact-item__value">м. Дніпро, просп. Дмитра Яворницького, 1</address>
+            </li>
+            <li class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <span class="contact-item__label">Електронна пошта</span>
+              <span class="contact-item__value"><a href="mailto:office@iec.com.ua">office@iec.com.ua</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="map reveal" data-map-src="https://www.google.com/maps?q=Дніпро,+проспект+Дмитра+Яворницького,+1&amp;hl=uk&amp;z=16&amp;output=embed">
+          <!-- Прев’ю карти: малюнок центру Дніпра за даними © OpenStreetMap (assets/img/map-dnipro.svg) -->
+          <img class="map__preview" src="assets/img/map-dnipro.svg" width="1000" height="800" alt="" loading="lazy">
+          <span class="map__pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="#65ac35"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg>
+          </span>
+
+          <div class="map__card">
+            <p class="map__address">
+              <strong>International Energy Consulting</strong>
+              м. Дніпро, просп. Дмитра Яворницького, 1
+            </p>
+            <div class="map__buttons">
+              <button class="btn btn--primary btn--sm" type="button" data-map-load>Показати на карті</button>
+              <a class="btn btn--outline btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Дніпро,+проспект+Дмитра+Яворницького,+1" target="_blank" rel="noopener">Відкрити в Google Maps</a>
+            </div>
+            <p class="map__note">Інтерактивна карта завантажується з Google Maps після натискання. Прев’ю: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =================================================================
+       ФУТЕР
+       ЗАГЛУШКИ: соцмережі, контакти.
+       ================================================================= -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/logo-white.svg" alt="International Energy Consulting" width="216" height="55" loading="lazy">
+          <p>Енергетичні рішення, що спираються на досвід.</p>
+
+          <!-- Соцмережі: вставте посилання замість # -->
+          <ul class="socials">
+            <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg></a></li>
+            <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.86.25-1.45 1.5-1.45h1.55V4.47A20 20 0 0 0 14.3 4.3c-2.2 0-3.8 1.35-3.8 3.85v2.35H8v3h2.5V21z"/></svg></a></li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Навігація у футері">
+          <p class="footer__title">Компанія</p>
+          <ul class="footer__links">
+            <li><a href="#about">Про компанію</a></li>
+            <li><a href="#experience">Досвід та можливості</a></li>
+            <li><a href="#services">Напрями діяльності</a></li>
+            <li><a href="#expertise">Наукова та галузева експертиза</a></li>
+            <li><a href="#cooperation">Міжнародне співробітництво</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <p class="footer__title">Напрями</p>
+          <ul class="footer__links">
+            <li><a href="#services" data-slide-link="0">Енергетичний консалтинг</a></li>
+            <li><a href="#services" data-slide-link="1">Системи накопичення енергії</a></li>
+            <li><a href="#services" data-slide-link="2">Торгівля електроенергією</a></li>
+            <li><a href="#services" data-slide-link="3">Енергетична інфраструктура</a></li>
+            <li><a href="#services" data-slide-link="4">Інжиніринг та інновації</a></li>
+            <li><a href="#services" data-slide-link="5">Міжнародне співробітництво</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__title">Контакти</p>
+          <ul class="footer__links">
+            <li>м. Дніпро, просп. Дмитра Яворницького, 1</li>
+            <li><a href="mailto:office@iec.com.ua">office@iec.com.ua</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 International Energy Consulting. Усі права захищено.</p>
+        <a href="#top" class="footer__up">
+          Нагору
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
